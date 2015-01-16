@@ -6,3 +6,5 @@
 3. Access http://[YOUR-PROJECT-URL]/permissoes
 4. TA-DA!
 
+Obs: ACL View is Bootstrap-ready! If you are using another Layout Scheme, you have to copy View/Permissoes/index.ctp to [APP]/Views/Plugin/acl_view/Permissoes/
+
